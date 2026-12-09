@@ -1,0 +1,42 @@
+diplome,age,sexe,milieu,periode,taux,variation_annuelle,proba_alerte,alerte_prevue
+Niveau moyen,Ensemble,Ensemble,Urbain,T4-2025,17.3,-0.3,0.25,True
+Niveau supérieur,Ensemble,Ensemble,Urbain,T4-2025,24.9,-0.3,0.41,True
+Sans diplôme,Ensemble,Ensemble,Urbain,T4-2025,6.1,-0.5,0.11,False
+Ensemble,15 - 24,Ensemble,Urbain,T4-2025,50.1,2.8,0.8,True
+Ensemble,25 - 34,Ensemble,Rural,T4-2025,7.8,0.0,0.25,True
+Ensemble,35 - 44,Ensemble,Urbain,T4-2025,9.0,-0.5,0.19,False
+Ensemble,45 et plus,Ensemble,Ensemble,T4-2025,3.7,0.1,0.11,False
+Ensemble,15 - 24,Féminin,Ensemble,T4-2025,53.4,3.6,0.89,True
+Ensemble,15 - 24,Masculin,Ensemble,T4-2025,31.5,0.7,0.51,True
+Ensemble,Ensemble,Féminin,Ensemble,T4-2025,20.8,1.4,0.37,True
+Sans diplôme,Ensemble,Féminin,Ensemble,T4-2025,4.8,-0.1,0.12,False
+Ensemble,Ensemble,Ensemble,Rural,T4-2025,6.2,0.0,0.15,False
+Ensemble,Ensemble,Ensemble,Urbain,T4-2025,16.5,0.0,0.21,True
+Ensemble,35 - 44,Ensemble,Rural,T4-2025,3.3,0.3,0.19,False
+Ensemble,25 - 34,Féminin,Ensemble,T4-2025,31.2,2.5,0.7,True
+Niveau moyen,Ensemble,Ensemble,Ensemble,T4-2025,14.6,-0.3,0.2,True
+Ensemble,15 - 24,Ensemble,Rural,T4-2025,20.4,-0.2,0.43,True
+Ensemble,25 - 34,Ensemble,Urbain,T4-2025,25.3,-0.2,0.33,True
+Ensemble,25 - 34,Masculin,Ensemble,T4-2025,16.1,-1.1,0.17,False
+Ensemble,45 et plus,Féminin,Ensemble,T4-2025,4.3,0.7,0.17,False
+Ensemble,45 et plus,Masculin,Ensemble,T4-2025,3.6,0.0,0.11,False
+Niveau supérieur,Ensemble,Ensemble,Ensemble,T4-2025,25.7,-0.2,0.35,True
+Ensemble,35 - 44,Ensemble,Ensemble,T4-2025,7.3,-0.2,0.16,False
+Ensemble,35 - 44,Masculin,Ensemble,T4-2025,6.6,-0.2,0.16,False
+Niveau supérieur,Ensemble,Ensemble,Rural,T4-2025,32.2,-0.2,0.38,True
+Sans diplôme,Ensemble,Ensemble,Ensemble,T4-2025,4.2,-0.4,0.08,False
+Niveau moyen,Ensemble,Féminin,Ensemble,T4-2025,23.8,0.6,0.41,True
+Niveau moyen,Ensemble,Masculin,Ensemble,T4-2025,13.1,-0.5,0.18,False
+Niveau supérieur,Ensemble,Masculin,Ensemble,T4-2025,20.1,-1.9,0.18,False
+Ensemble,45 et plus,Ensemble,Rural,T4-2025,2.0,0.2,0.11,False
+Ensemble,Ensemble,Ensemble,Ensemble,T4-2025,12.9,0.0,0.16,False
+Niveau moyen,Ensemble,Ensemble,Rural,T4-2025,8.0,-0.3,0.2,True
+Sans diplôme,Ensemble,Ensemble,Rural,T4-2025,2.6,-0.1,0.09,False
+Ensemble,Ensemble,Masculin,Ensemble,T4-2025,10.6,-0.5,0.13,False
+Ensemble,45 et plus,Ensemble,Urbain,T4-2025,4.8,0.0,0.14,False
+Ensemble,Ensemble,Féminin,Ensemble,T4-2025,20.8,1.4,0.37,True
+Niveau supérieur,Ensemble,Féminin,Ensemble,T4-2025,34.7,1.9,0.71,True
+Sans diplôme,Ensemble,Masculin,Ensemble,T4-2025,4.1,-0.4,0.08,False
+Ensemble,15 - 24,Ensemble,Ensemble,T4-2025,37.2,1.5,0.63,True
+Ensemble,25 - 34,Ensemble,Ensemble,T4-2025,20.0,-0.1,0.27,True
+Ensemble,35 - 44,Féminin,Ensemble,T4-2025,9.9,-0.1,0.24,True

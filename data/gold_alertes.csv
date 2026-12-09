@@ -1,0 +1,7 @@
+source,diplome,age,sexe,milieu,periode,taux_un_an_avant,taux,variation_annuelle,niveau_alerte
+i4249,Ensemble,15 - 24,Ensemble,Ensemble,T4-2025,35.7,37.2,1.5,hausse
+i4249,Ensemble,15 - 24,Ensemble,Urbain,T4-2025,47.3,50.1,2.8,forte hausse
+i4252,Ensemble,15 - 24,Féminin,Ensemble,T4-2025,49.8,53.4,3.6,forte hausse
+i4252,Ensemble,25 - 34,Féminin,Ensemble,T4-2025,28.7,31.2,2.5,forte hausse
+i4248,Ensemble,Ensemble,Féminin,Ensemble,T4-2025,19.4,20.8,1.4,hausse
+i4248,Niveau supérieur,Ensemble,Féminin,Ensemble,T4-2025,32.8,34.7,1.9,hausse
