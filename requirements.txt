@@ -1,3 +1,4 @@
-streamlit, 
-pandas, 
+streamlit==1.68.0
+altair
+pandas
 pyspark==3.5.3
